@@ -1,0 +1,9 @@
+============================================================
+HASIL EVALUASI KUANTITATIF (FRÉCHET INCEPTION DISTANCE)
+============================================================
+Jumlah Sampel (Real vs Generated) : 960
+Dimensi Fitur InceptionV3         : 2048
+Skor FID                          : 243.2353
+Artefak Grafik Loss               : D:\Work\Dataset\output\grafik_loss.png
+Artefak Uji Kualitatif            : D:\Work\Dataset\output\hasil_generate.png
+============================================================

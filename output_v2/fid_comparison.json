@@ -1,0 +1,25 @@
+{
+  "num_samples_train": 5091,
+  "checkpoints": [
+    {
+      "epoch": 80,
+      "num_samples_train": 5091,
+      "fid_samples": 960,
+      "d_loss": 0.4794304336928114,
+      "g_loss": 3.0797968318190754,
+      "fid_score": 211.11170959472656,
+      "qualitative_image": "output_v2\\hasil_generate_epoch_80.png",
+      "weights_path": "output_v2\\generator_epoch_80.pth"
+    },
+    {
+      "epoch": 150,
+      "num_samples_train": 5091,
+      "fid_samples": 960,
+      "d_loss": 0.4603226935561699,
+      "g_loss": 3.586594172670871,
+      "fid_score": 216.81500244140625,
+      "qualitative_image": "output_v2\\hasil_generate_epoch_150.png",
+      "weights_path": "output_v2\\generator_epoch_150.pth"
+    }
+  ]
+}

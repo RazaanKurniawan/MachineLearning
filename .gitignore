@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large PyTorch model weights (reproducible via src/train.py)
+*.pth
+*.pt
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
